@@ -1,8 +1,8 @@
 # The Lantern Keeper's Attic
 
-[![make.fun bounty](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
-[![make.fun rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
-[![make.fun reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000)
+[![make.fun bounty](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![make.fun rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/nurulnr/best-point-and-click-game-20261206-2000/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![make.fun reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/nurulnr/best-point-and-click-game-20261206-2000/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
 
 A small original point-and-click adventure. Dusk is settling over the rooftops,
 the attic lantern has gone dark, and Mara the Keeper needs a hand: find the brass
